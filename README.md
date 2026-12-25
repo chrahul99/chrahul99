@@ -21,12 +21,3 @@ I build interactive 3D experiences in **Unity** and developer tools in **Python*
 **[BuildLens AR](https://buildlens-webar.vercel.app/)** lets you lift the roof, separate floors and measure rooms. Scan the [printed plan](https://buildlens-webar.vercel.app/House-01.pdf) or explore in 3D without a camera. [Unity source](https://github.com/chrahul99/BuildLens-AR-Augmented-Reality)
 
 **[Gateway Doctor](https://gateway-doctor.vercel.app/)** shows which AI provider answered, which attempts failed and what the request cost. Try eight scenarios without an API key. [TypeScript source](https://github.com/chrahul99/gateway-doctor)
-
-<details>
-<summary><strong>How the ASCII artwork works</strong></summary>
-
-The knot is a tube wrapped around a trefoil curve. A depth buffer picks the visible surface at each character position. The direction of the light determines which characters appear, from dots in shadow to `@` in the highlights.
-
-I projected a stack of 3D blocks onto the grid for the house and layered sine waves for the signal. [See the drawing code](https://github.com/chrahul99/chrahul99/blob/main/tools/draw.mjs) or regenerate all four SVGs with `node tools/draw.mjs`.
-
-</details>
